@@ -1,5 +1,4 @@
-An estimated bill of materials is listed below.
-
+-BOM-
 | Component | Quantity | Estimated unit cost | Estimated total |
 |-----------|----------|---------------------|-----------------|
 | [Hosyond 4 inch touchscreen](https://www.amazon.com/dp/B0FGJJ24S1) | 1 | $20.00 | $20.00 |
@@ -19,4 +18,4 @@ An estimated bill of materials is listed below.
 | [Rubber bands (medium)](https://www.aliexpress.us/item/3256807605184312.html) | 1 pack | $1.00 | $1.00 |
 | **Estimated total** | | | **$78.00** |
 
-Prices are estimates and do not include tax or shipping.
+excluding shipping and tax 
